@@ -1,0 +1,23 @@
+/* src/index.css */
+
+/* reset */
+* { box-sizing: border-box; }
+
+html, body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* IMPORTANT: enlever le display:flex/center de Vite */
+body {
+  display: block;
+  background: #f6f7fb;  /* ✅ même fond que ta page login */
+  color: #111827;
+}
